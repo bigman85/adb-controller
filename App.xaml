@@ -1,0 +1,22 @@
+<Application x:Class="ADBController.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:converters="clr-namespace:ADBController.Converters">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <!-- 样式资源 -->
+                <ResourceDictionary Source="Styles/Generic.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+            
+            <!-- 转换器资源 -->
+            <converters:BooleanToVisibilityConverter x:Key="BooleanToVisibilityConverter"/>
+            <converters:InverseBooleanConverter x:Key="InverseBooleanConverter"/>
+            <converters:FileSizeConverter x:Key="FileSizeConverter"/>
+            <converters:UnixTimeStampConverter x:Key="UnixTimeStampConverter"/>
+            <converters:StringIsNullOrEmptyConverter x:Key="StringIsNullOrEmptyConverter"/>
+            <converters:DeviceStatusToColorConverter x:Key="DeviceStatusToColorConverter"/>
+            <converters:MultiValueToBooleanConverter x:Key="MultiValueToBooleanConverter"/>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
